@@ -1,0 +1,38 @@
+name: Refresh profile activity
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 6 * * 1'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: >-
+      github.repository == 'SAMortazavi/SAMortazavi' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' || vars.PROFILE_AUTO_UPDATE == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Fetch public activity and draw the charts
+        run: python3 .github/scripts/activity.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Commit changed graphics
+        run: |
+          git add -- assets/profile/activity.svg assets/profile/activity-small.svg assets/profile/activity-still.svg assets/profile/activity-small-still.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh GitHub profile activity graphics"
+          git push origin HEAD:main
