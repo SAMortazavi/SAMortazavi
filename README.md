@@ -3,7 +3,7 @@
     <source media="(prefers-reduced-motion: reduce) and (max-width: 560px)" srcset="./assets/profile/intro-small-still.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/intro-still.svg">
     <source media="(max-width: 560px)" srcset="./assets/profile/intro-small.svg">
-    <img width="100%" src="./assets/profile/intro.svg" alt="Hi, I’m Abolfazl! I work on AI, EEG and speech processing.">
+    <img width="100%" src="./assets/profile/intro.svg" alt="Hi, I’m Abolfazl, an AI researcher working on neural decoding, EEG–fMRI, speech recognition, NLP, computer vision and vision–language models.">
   </picture>
 </p>
 
@@ -15,39 +15,58 @@
   <a href="https://samortazavi.github.io/Resumes/Seyed_Abolfazl_Mortazavi_Resume.pdf">Résumé</a>
 </p>
 
-I’m **Seyed Abolfazl Mortazavi**, an AI researcher and ML engineer in Tehran. My main interests are **neural decoding, EEG–fMRI and speech recognition**.
+I’m **Seyed Abolfazl Mortazavi**, an AI researcher and ML engineer in Tehran. I focus on **neural decoding**, **simultaneous EEG–fMRI** and **speech recognition**. I’ve also worked on computer vision, natural language processing (NLP) and vision–language models (VLMs).
 
-🧠 At **Sharif**, I trained models to tell where someone was looking from EEG signals. I also study human memory using fMRI in the Ghazizadeh Lab.
+🧠 At **Sharif**, I trained models to decode gaze direction from EEG, including recordings made inside an MRI scanner. I also study human memory using fMRI in the Ghazizadeh Lab.
 
-🎙️ On **Shatel’s speech team**, I build Persian and English speech systems. My call analysis pipeline processes **1,000+ calls a day**.
+⚙️ At **Shatel**, I train Persian and English speech recognizers, analyze conversations with language models and develop multilingual OCR tools. One of the systems I built reviews **1,000+ calls a day** for quality assurance.
 
 🏆 I took **first place** in the **iAAA 2026 Speaker Identification Challenge** among more than 200 teams.
 
 ## Tools I use
 
 <p>
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/tools-1-still.svg"><img src="./assets/profile/tools-1.svg" width="300" alt="Python, PyTorch, MATLAB, TensorFlow, scikit-learn"></picture>
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/tools-2-still.svg"><img src="./assets/profile/tools-2.svg" width="300" alt="OpenCV, FastAPI, Docker, Git, Linux"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/tools-1-still.svg"><img src="./assets/profile/tools-1.svg" width="300" alt="Python, MATLAB, NumPy, SciPy, pandas"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/tools-2-still.svg"><img src="./assets/profile/tools-2.svg" width="300" alt="PyTorch, PyTorch Lightning, TensorFlow, scikit-learn, Hugging Face"></picture><br>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/tools-3-still.svg"><img src="./assets/profile/tools-3.svg" width="300" alt="OpenCV, Matplotlib, Jupyter, MLflow, FastAPI"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/tools-4-still.svg"><img src="./assets/profile/tools-4.svg" width="300" alt="Docker, Git, GitHub, Linux, LaTeX"></picture>
 </p>
 
-For brain recordings I use **MNE-Python** and **AFNI**. For model training and deployment I also work with **PyTorch Lightning**, **Hugging Face Transformers** and **MLflow**.
+I design visual experiments in Psychtoolbox, record gaze with an EyeLink 1000 Plus and analyze EEG and fMRI recordings with **MNE-Python**, **EEGLAB** and **AFNI**.
 
-## Repositories
+I train models with **PyTorch Lightning** and **Hugging Face Transformers**, track experiments with MLflow and TensorBoard, and deploy models with FastAPI and Docker.
+
+<details>
+<summary><b>Software tools by task</b></summary>
+
+- **Speech, language and vision** · librosa, Hugging Face Transformers, NLTK, OpenCV
+- **Model training** · PyTorch, PyTorch Lightning, TensorFlow, scikit-learn, XGBoost
+- **Data analysis** · Python, MATLAB, NumPy, SciPy, pandas, Jupyter, Matplotlib, seaborn
+- **Experiment tracking** · MLflow, TensorBoard
+- **Development and deployment** · FastAPI, Docker, Conda, Git, GitHub, Linux
+- **Scientific writing** · LaTeX
+
+</details>
+
+## Public repositories
+
+> 🔒 My main industry projects are in **private repositories** under employer and client confidentiality agreements. I can share approved demos or technical summaries [on request](mailto:Seyyed79Abolfazl@gmail.com).
 
 <p><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/eeg-still.svg"><img src="./assets/profile/eeg.svg" width="23" height="23" alt=""></picture> &nbsp;<b><a href="https://github.com/SAMortazavi/EEG-Signal-Processing">EEG signal processing</a></b> · Artifact removal, spatial filtering and brain source localization in MATLAB.</p>
 
 <p><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/speech-still.svg"><img src="./assets/profile/speech.svg" width="23" height="23" alt=""></picture> &nbsp;<b><a href="https://github.com/SAMortazavi/Speech-Enhancement-Algorithm">Speech enhancement</a></b> · Spectral subtraction and wavelet denoising in MATLAB.</p>
+
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/nlp-still.svg"><img src="./assets/profile/nlp.svg" width="23" height="23" alt=""></picture> &nbsp;<b><a href="https://github.com/SAMortazavi/Neuromatch-NLP">Neuromatch NLP</a></b> · Two fake news classifiers, one using BERT and one trained on word counts.</p>
 
 <p><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/vit-still.svg"><img src="./assets/profile/vit.svg" width="23" height="23" alt=""></picture> &nbsp;<b><a href="https://github.com/SAMortazavi/Simple-VIT">Vision Transformer</a></b> · Patch embeddings and self-attention in PyTorch, tested on CIFAR-10.</p>
 
 <p><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/vision-still.svg"><img src="./assets/profile/vision.svg" width="23" height="23" alt=""></picture> &nbsp;<b><a href="https://github.com/SAMortazavi/Computational-Intelligence">Image classification</a></b> · Transfer learning and pruning. My classifier achieved <b>98.37% accuracy</b> on the project dataset.</p>
 
 <details>
-<summary><b>More projects in signal processing, vision and NLP</b></summary>
+<summary><b>More projects in signal processing and computer vision</b></summary>
 
 - [Modulation recognition](https://github.com/SAMortazavi/Modulation-Recognition) — multiscale and shallow CNNs for radio signals.
 - [Medical image analysis](https://github.com/SAMortazavi/Medical-Image-Analysis-and-Processing) — image denoising and quality assessment.
-- [Neuromatch NLP](https://github.com/SAMortazavi/Neuromatch-NLP) — classifying news articles to detect misinformation.
 - [EMG classification](https://github.com/SAMortazavi/EMG_Classification_Project) — learning from muscle activity.
 - [Recurrent models for NASA B0005](https://github.com/SAMortazavi/RNN-for-NASA-B0005) — battery time series.
 - [Digital image processing](https://github.com/SAMortazavi/Digital-Image-Processing) and [DSP projects](https://github.com/SAMortazavi/DSP-Final-Projects).
@@ -80,23 +99,27 @@ My undergraduate research examined whether steady-state visual evoked potentials
 </details>
 
 <details>
-<summary><b>Speech recognition at Shatel and model evaluation</b></summary>
+<summary><b>Shatel · Speech recognition, conversation analysis and multilingual OCR</b></summary>
 
-I processed hundreds of thousands of hours of speech and millions of transcripts. About **50,000 hours** of audio went into model training. I built the APIs behind a workflow that transcribes and summarizes calls, detects speech overlap and silence, and flags keywords for quality review.
+I work on the **Speech Team** as a data scientist and AI researcher. I’ve curated hundreds of thousands of hours of speech and millions of transcripts. We used about **50,000 hours** of audio to train speech models.
 
-| Speech recognition evaluation | Word error rate |
+I designed and deployed a system that transcribes and summarizes calls, analyzes emotion and sentiment, flags keywords and measures silence and overlapping speech. I also investigated recording problems and dropped calls, then presented my findings to help the operations team decide what to fix.
+
+**Speech recognition benchmarks**
+
+| Evaluation set | Word error rate |
 | --- | ---: |
 | Persian speech | 2.97% |
 | Noisy call-center audio | 8.02% |
 | Persian in bilingual evaluation | 4.02% |
 | English on LibriSpeech test-clean | 1.96% |
 
-- **Emotion recognition** reached 87% macro-F1 across six classes. Speakers could appear in both training and evaluation.
-- **Speech watermarking** used a 16-bit payload. The bit error rate was zero on clean audio and averaged below 1% across the tested perturbations.
-- **End-of-turn detection** combined the transcript with voice activity to identify when a caller had finished speaking.
-- **Multilingual OCR** reached over 97% F1 for locating text regions in Persian, Arabic and English documents.
+**Other projects at Shatel**
 
-Some of my work involves private recordings and proprietary systems. I can share approved technical notes or demos where confidentiality agreements permit.
+- **Multilingual OCR** · I built the preprocessing, text detection and FastAPI service for Persian, Arabic and English documents. Text localization scored over 97% F1.
+- **Spoken dialogue** · I contributed to ZiCall, a Persian dialogue system for contact centers. My work on end-of-turn detection combined transcript and voice activity cues to tell when a caller had finished speaking.
+- **Emotion recognition** · My model reached 87% macro-F1 across six classes on noisy calls. Speakers could appear in both training and evaluation.
+- **Synthetic speech watermarking** · I embedded 16 bits in synthesized speech. The bit error rate was zero on clean audio and averaged below 1% across the tested perturbations.
 
 </details>
 
